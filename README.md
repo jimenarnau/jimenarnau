@@ -50,7 +50,6 @@ An accessible mobile-first web application that adapts **INCIBE's Experiencia S�
 * Applied **WCAG 2.2 AA** accessibility principles.
 * Developed an interactive learning experience focused on **smishing prevention**.
 
-[View project →](#)
 
 ### 🦊 FoxBit — 3D Educational Platform
 
