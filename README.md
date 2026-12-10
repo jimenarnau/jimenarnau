@@ -63,7 +63,7 @@ A team-developed **3D educational web application** designed to help teenagers l
 * Managed level conditions using JSON data and seed scripts.
 * Worked collaboratively in a team to coordinate tasks, discuss solutions and solve technical issues.
 
-[View project →]([#](https://github.com/AlexxCFH/Foxbit))
+[View project →](https://github.com/AlexxCFH/Foxbit)
 
 ---
 
